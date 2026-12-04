@@ -1,8 +1,8 @@
 const users = [
   { id: 1, name: 'Ada Lovelace' },
-  { id: 2, name: 'Grace Hooper' },
+  { id: 2, name: 'Grace Hopper' },
   { id: 3, name: 'Alan Turing' },
-  { id: 4, name: 'Coriline Johns' },
+  { id: 4, name: 'Caroline Johns' },
 ];
 
 export default function findAllUsers() {

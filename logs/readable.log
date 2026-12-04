@@ -153,3 +153,305 @@
   level: 'info',
   timestamp: '04-11-2026 21:20:03'
 }
+{
+  message: '🔨 Creando backend',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:20'
+}
+{
+  message: '🔨 Creando servidor de Archivos Estáticos',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:20'
+}
+{
+  message: '🛣️ Registrando rutas',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:20'
+}
+{
+  message: 'GET / 200 22.918 ms - 494',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:23'
+}
+{
+  message: 'GET /favicon-32x32.png 200 2.429 ms - 1190',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:24'
+}
+{
+  message: 'GET /favicon.ico 200 0.721 ms - 15406',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:24'
+}
+{
+  message: 'GET / 304 15.544 ms - -',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:28'
+}
+{
+  message: 'GET /favicon-32x32.png 304 1.243 ms - -',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:28'
+}
+{
+  message: 'GET /favicon.ico 304 0.560 ms - -',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:28'
+}
+{
+  message: 'GET / 304 3.421 ms - -',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:29'
+}
+{
+  message: 'GET /favicon-32x32.png 304 0.712 ms - -',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:29'
+}
+{
+  message: 'GET / 304 3.201 ms - -',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:29'
+}
+{
+  message: 'GET /favicon.ico 304 0.495 ms - -',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:29'
+}
+{
+  message: 'GET / 304 5.239 ms - -',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:29'
+}
+{
+  message: 'GET /favicon-32x32.png 304 0.716 ms - -',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:29'
+}
+{
+  message: 'GET /favicon.ico 200 0.720 ms - 15406',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:29'
+}
+{
+  message: 'GET / 304 2.990 ms - -',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:30'
+}
+{
+  message: 'GET /favicon-32x32.png 304 0.588 ms - -',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:30'
+}
+{
+  message: 'GET / 304 11.867 ms - -',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:46'
+}
+{
+  message: 'GET /favicon-32x32.png 304 0.398 ms - -',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:47'
+}
+{
+  message: 'GET /users 200 1.188 ms - 135',
+  level: 'info',
+  timestamp: '04-12-2026 16:22:55'
+}
+{
+  message: 'Esto es un mensaje de ERROR - algo falló',
+  level: 'error',
+  timestamp: '04-12-2026 16:23:07'
+}
+{
+  message: 'Esto es un mensaje de WARN - algo podría estar mal',
+  level: 'warn',
+  timestamp: '04-12-2026 16:23:07'
+}
+{
+  message: 'Esto es un mensaje de INFO - operación exitosa',
+  level: 'info',
+  timestamp: '04-12-2026 16:23:07'
+}
+{
+  message: 'GET /test-logs 200 1.907 ms - 130',
+  level: 'info',
+  timestamp: '04-12-2026 16:23:07'
+}
+{
+  message: '🔨 Creando backend',
+  level: 'info',
+  timestamp: '04-12-2026 16:24:56'
+}
+{
+  message: '🔨 Creando servidor de Archivos Estáticos',
+  level: 'info',
+  timestamp: '04-12-2026 16:24:56'
+}
+{
+  message: '🛣️ Registrando rutas',
+  level: 'info',
+  timestamp: '04-12-2026 16:24:56'
+}
+{
+  message: 'GET / 304 28.678 ms - -',
+  level: 'info',
+  timestamp: '04-12-2026 16:25:00'
+}
+{
+  message: 'GET /favicon-32x32.png 304 1.609 ms - -',
+  level: 'info',
+  timestamp: '04-12-2026 16:25:00'
+}
+{
+  message: 'GET /test-exception 200 1.317 ms - 60',
+  level: 'info',
+  timestamp: '04-12-2026 16:25:14'
+}
+{
+  message: 'GET /test-rejection 200 0.864 ms - 59',
+  level: 'info',
+  timestamp: '04-12-2026 16:25:33'
+}
+{
+  error: Error: Promesa rechazada de prueba sin catch
+      at triggerTestRejection (file:///workspaces/DWSSR-2026b/server/modules/diagnostics/diagnostics.service.js:27:18)
+      at testRejection (file:///workspaces/DWSSR-2026b/server/modules/diagnostics/diagnostics.controller.js:25:3)
+      at Layer.handle [as handle_request] (/workspaces/DWSSR-2026b/node_modules/express/lib/router/layer.js:95:5)
+      at next (/workspaces/DWSSR-2026b/node_modules/express/lib/router/route.js:137:13)
+      at Route.dispatch (/workspaces/DWSSR-2026b/node_modules/express/lib/router/route.js:112:3)
+      at Layer.handle [as handle_request] (/workspaces/DWSSR-2026b/node_modules/express/lib/router/layer.js:95:5)
+      at /workspaces/DWSSR-2026b/node_modules/express/lib/router/index.js:281:22
+      at router.process_params (/workspaces/DWSSR-2026b/node_modules/express/lib/router/index.js:335:12)
+      at next (/workspaces/DWSSR-2026b/node_modules/express/lib/router/index.js:275:10)
+      at router.handle (/workspaces/DWSSR-2026b/node_modules/express/lib/router/index.js:174:3),
+  level: 'error',
+  message: 'unhandledRejection: Promesa rechazada de prueba sin catch\n' +
+    'Error: Promesa rechazada de prueba sin catch\n' +
+    '    at triggerTestRejection (file:///workspaces/DWSSR-2026b/server/modules/diagnostics/diagnostics.service.js:27:18)\n' +
+    '    at testRejection (file:///workspaces/DWSSR-2026b/server/modules/diagnostics/diagnostics.controller.js:25:3)\n' +
+    '    at Layer.handle [as handle_request] (/workspaces/DWSSR-2026b/node_modules/express/lib/router/layer.js:95:5)\n' +
+    '    at next (/workspaces/DWSSR-2026b/node_modules/express/lib/router/route.js:137:13)\n' +
+    '    at Route.dispatch (/workspaces/DWSSR-2026b/node_modules/express/lib/router/route.js:112:3)\n' +
+    '    at Layer.handle [as handle_request] (/workspaces/DWSSR-2026b/node_modules/express/lib/router/layer.js:95:5)\n' +
+    '    at /workspaces/DWSSR-2026b/node_modules/express/lib/router/index.js:281:22\n' +
+    '    at router.process_params (/workspaces/DWSSR-2026b/node_modules/express/lib/router/index.js:335:12)\n' +
+    '    at next (/workspaces/DWSSR-2026b/node_modules/express/lib/router/index.js:275:10)\n' +
+    '    at router.handle (/workspaces/DWSSR-2026b/node_modules/express/lib/router/index.js:174:3)',
+  stack: 'Error: Promesa rechazada de prueba sin catch\n' +
+    '    at triggerTestRejection (file:///workspaces/DWSSR-2026b/server/modules/diagnostics/diagnostics.service.js:27:18)\n' +
+    '    at testRejection (file:///workspaces/DWSSR-2026b/server/modules/diagnostics/diagnostics.controller.js:25:3)\n' +
+    '    at Layer.handle [as handle_request] (/workspaces/DWSSR-2026b/node_modules/express/lib/router/layer.js:95:5)\n' +
+    '    at next (/workspaces/DWSSR-2026b/node_modules/express/lib/router/route.js:137:13)\n' +
+    '    at Route.dispatch (/workspaces/DWSSR-2026b/node_modules/express/lib/router/route.js:112:3)\n' +
+    '    at Layer.handle [as handle_request] (/workspaces/DWSSR-2026b/node_modules/express/lib/router/layer.js:95:5)\n' +
+    '    at /workspaces/DWSSR-2026b/node_modules/express/lib/router/index.js:281:22\n' +
+    '    at router.process_params (/workspaces/DWSSR-2026b/node_modules/express/lib/router/index.js:335:12)\n' +
+    '    at next (/workspaces/DWSSR-2026b/node_modules/express/lib/router/index.js:275:10)\n' +
+    '    at router.handle (/workspaces/DWSSR-2026b/node_modules/express/lib/router/index.js:174:3)',
+  rejection: true,
+  date: 'Fri Dec 04 2026 16:25:33 GMT+0000 (Coordinated Universal Time)',
+  process: {
+    pid: 23949,
+    uid: 1000,
+    gid: 1000,
+    cwd: '/workspaces/DWSSR-2026b',
+    execPath: '/usr/local/bin/node',
+    version: 'v24.22.3',
+    argv: [
+      '/usr/local/bin/node',
+      '/workspaces/DWSSR-2026b/server/bin/www.js'
+    ],
+    memoryUsage: {
+      rss: 86429696,
+      heapTotal: 34410496,
+      heapUsed: 16819944,
+      external: 4181840,
+      arrayBuffers: 197935
+    }
+  },
+  os: { loadavg: [ 1.63, 1.33, 1.02 ], uptime: 4939.58 },
+  trace: [
+    {
+      column: 18,
+      file: 'file:///workspaces/DWSSR-2026b/server/modules/diagnostics/diagnostics.service.js',
+      function: 'triggerTestRejection',
+      line: 27,
+      method: null,
+      native: false
+    },
+    {
+      column: 3,
+      file: 'file:///workspaces/DWSSR-2026b/server/modules/diagnostics/diagnostics.controller.js',
+      function: 'testRejection',
+      line: 25,
+      method: null,
+      native: false
+    },
+    {
+      column: 5,
+      file: '/workspaces/DWSSR-2026b/node_modules/express/lib/router/layer.js',
+      function: 'Layer.handle [as handle_request]',
+      line: 95,
+      method: 'handle [as handle_request]',
+      native: false
+    },
+    {
+      column: 13,
+      file: '/workspaces/DWSSR-2026b/node_modules/express/lib/router/route.js',
+      function: 'next',
+      line: 137,
+      method: null,
+      native: false
+    },
+    {
+      column: 3,
+      file: '/workspaces/DWSSR-2026b/node_modules/express/lib/router/route.js',
+      function: 'Route.dispatch',
+      line: 112,
+      method: 'dispatch',
+      native: false
+    },
+    {
+      column: 5,
+      file: '/workspaces/DWSSR-2026b/node_modules/express/lib/router/layer.js',
+      function: 'Layer.handle [as handle_request]',
+      line: 95,
+      method: 'handle [as handle_request]',
+      native: false
+    },
+    {
+      column: 22,
+      file: '/workspaces/DWSSR-2026b/node_modules/express/lib/router/index.js',
+      function: null,
+      line: 281,
+      method: null,
+      native: false
+    },
+    {
+      column: 12,
+      file: '/workspaces/DWSSR-2026b/node_modules/express/lib/router/index.js',
+      function: 'router.process_params',
+      line: 335,
+      method: 'process_params',
+      native: false
+    },
+    {
+      column: 10,
+      file: '/workspaces/DWSSR-2026b/node_modules/express/lib/router/index.js',
+      function: 'next',
+      line: 275,
+      method: null,
+      native: false
+    },
+    {
+      column: 3,
+      file: '/workspaces/DWSSR-2026b/node_modules/express/lib/router/index.js',
+      function: 'router.handle',
+      line: 174,
+      method: 'handle',
+      native: false
+    }
+  ],
+  timestamp: '04-12-2026 16:25:33'
+}
