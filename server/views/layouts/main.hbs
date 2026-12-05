@@ -1,46 +1,47 @@
 <!DOCTYPE html>
-<html data-theme="light">
+<html lang="es" data-theme="light">
 
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>{{title}}</title>
 
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
-
-  {{!-- Carga de estilos y scripts de Vite --}}
-  {{{viteAssets}}}
 </head>
 
 <body>
 
-  <!-- Barra de navegación -->
-  <nav class="navbar bg-primary text-primary-content shadow-md">
+  <!-- Contenedor del menú lateral -->
+  <div class="drawer">
 
-    <!-- Sección izquierda: logo y nombre -->
-    <div class="navbar-start">
-      <a href="/" class="btn btn-ghost gap-2">
-        <img src="/favicon-32x32.png" alt="Logo" class="h-8 w-8" />
+    <!-- Control del menú móvil -->
+    <input
+      id="mobile-drawer"
+      type="checkbox"
+      class="drawer-toggle"
+    />
 
-        <span class="text-xl font-bold tracking-wide">
-          DWSSR
-        </span>
-      </a>
+    <!-- Contenido principal -->
+    <div class="drawer-content min-h-screen">
+
+      <!-- Barra de navegación -->
+      {{> _navbar }}
+
+      <!-- Contenido de las páginas -->
+      <main class="p-8">
+        {{{body}}}
+      </main>
+
     </div>
 
-    <!-- Sección derecha: menú -->
-    <div class="navbar-end">
-      <ul class="menu menu-horizontal px-1 gap-1">
-        <li><a href="/" class="hover:text-accent font-medium">Inicio</a></li>
-        <li><a href="/users" class="hover:text-accent font-medium">Usuarios</a></li>
-        <li><a href="/test-logs" class="hover:text-accent font-medium">Diagnósticos</a></li>
-      </ul>
-    </div>
+    <!-- Menú lateral para móviles -->
+    {{> _mobNavbar }}
 
-  </nav>
+  </div>
 
-  <!-- Contenido principal -->
-  <main class="p-8">
-    {{{body}}}
-  </main>
+  <!-- Carga de estilos y scripts de Vite -->
+  {{{viteAssets}}}
 
 </body>
 
