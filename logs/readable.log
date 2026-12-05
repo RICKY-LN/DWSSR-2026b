@@ -830,3 +830,423 @@
   level: 'info',
   timestamp: '05-12-2026 15:51:47'
 }
+{
+  message: '🔨 Creando backend',
+  level: 'info',
+  timestamp: '05-12-2026 22:43:03'
+}
+{
+  message: '🔨 Creando servidor de Archivos Estáticos',
+  level: 'info',
+  timestamp: '05-12-2026 22:43:03'
+}
+{
+  message: '🛣️ Registrando rutas',
+  level: 'info',
+  timestamp: '05-12-2026 22:43:03'
+}
+{
+  message: 'GET / 200 29.877 ms - 1417',
+  level: 'info',
+  timestamp: '05-12-2026 22:43:32'
+}
+{
+  message: 'GET /favicon-32x32.png 304 2.855 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:43:32'
+}
+{
+  message: 'GET / 200 14.729 ms - 10178',
+  level: 'info',
+  timestamp: '05-12-2026 22:52:50'
+}
+{
+  message: 'GET /favicon-32x32.png 304 0.546 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:52:50'
+}
+{
+  message: 'GET /assets/home.svg 200 16.317 ms - 402',
+  level: 'info',
+  timestamp: '05-12-2026 22:52:50'
+}
+{
+  message: 'GET /assets/list-bullet.svg 200 2.465 ms - 305',
+  level: 'info',
+  timestamp: '05-12-2026 22:52:50'
+}
+{
+  message: 'GET /assets/plus.svg 200 2.396 ms - 205',
+  level: 'info',
+  timestamp: '05-12-2026 22:52:50'
+}
+{
+  message: 'GET /assets/users.svg 200 26.118 ms - 419',
+  level: 'info',
+  timestamp: '05-12-2026 22:52:50'
+}
+{
+  message: 'GET /assets/log-in.svg 200 29.244 ms - 330',
+  level: 'info',
+  timestamp: '05-12-2026 22:52:50'
+}
+{
+  message: 'GET /assets/information-circle.svg 200 18.801 ms - 278',
+  level: 'info',
+  timestamp: '05-12-2026 22:52:50'
+}
+{
+  message: 'GET /assets/user-plus.svg 200 25.965 ms - 353',
+  level: 'info',
+  timestamp: '05-12-2026 22:52:50'
+}
+{
+  message: 'GET /assets/log-out.svg 200 0.885 ms - 330',
+  level: 'info',
+  timestamp: '05-12-2026 22:52:51'
+}
+{
+  message: 'GET /assets/briefcase.svg 200 4.360 ms - 408',
+  level: 'info',
+  timestamp: '05-12-2026 22:52:51'
+}
+{
+  message: 'GET /favicon.ico 304 0.473 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:52:51'
+}
+{
+  message: 'GET / 304 8.590 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:05'
+}
+{
+  message: 'GET /favicon-32x32.png 304 7.504 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:05'
+}
+{
+  message: 'GET /assets/log-in.svg 304 3.129 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:06'
+}
+{
+  message: 'GET /assets/list-bullet.svg 304 2.196 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:06'
+}
+{
+  message: 'GET /assets/plus.svg 304 0.750 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:06'
+}
+{
+  message: 'GET /assets/users.svg 304 1.392 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:06'
+}
+{
+  message: 'GET /assets/information-circle.svg 304 1.686 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:06'
+}
+{
+  message: 'GET /assets/log-out.svg 304 0.766 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:06'
+}
+{
+  message: 'GET /assets/user-plus.svg 304 0.986 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:06'
+}
+{
+  message: 'GET /assets/home.svg 304 1.000 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:06'
+}
+{
+  message: 'GET /assets/briefcase.svg 304 2.359 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:06'
+}
+{
+  message: 'GET /project 404 7.118 ms - 10925',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:10'
+}
+{
+  message: 'GET /favicon-32x32.png 304 0.775 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:10'
+}
+{
+  message: 'GET /assets/briefcase.svg 304 1.016 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:10'
+}
+{
+  message: 'GET /assets/log-out.svg 304 1.103 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:10'
+}
+{
+  message: 'GET /assets/list-bullet.svg 304 1.471 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:10'
+}
+{
+  message: 'GET /assets/log-in.svg 304 0.201 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:10'
+}
+{
+  message: 'GET /assets/user-plus.svg 304 0.742 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:10'
+}
+{
+  message: 'GET /assets/home.svg 304 0.338 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:10'
+}
+{
+  message: 'GET /assets/plus.svg 304 0.241 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:10'
+}
+{
+  message: 'GET /assets/users.svg 304 0.413 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:10'
+}
+{
+  message: 'GET /assets/information-circle.svg 304 1.721 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:10'
+}
+{
+  message: 'GET /project/add 404 8.654 ms - 10925',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:17'
+}
+{
+  message: 'GET /favicon-32x32.png 304 0.268 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:18'
+}
+{
+  message: 'GET /assets/log-in.svg 304 3.203 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:18'
+}
+{
+  message: 'GET /assets/list-bullet.svg 304 2.914 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:18'
+}
+{
+  message: 'GET /assets/plus.svg 304 5.323 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:18'
+}
+{
+  message: 'GET /assets/users.svg 304 1.716 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:18'
+}
+{
+  message: 'GET /assets/information-circle.svg 304 0.256 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:18'
+}
+{
+  message: 'GET /assets/log-out.svg 304 1.091 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:18'
+}
+{
+  message: 'GET /assets/home.svg 304 0.241 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:18'
+}
+{
+  message: 'GET /assets/briefcase.svg 304 3.677 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:18'
+}
+{
+  message: 'GET /assets/user-plus.svg 304 0.331 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:18'
+}
+{
+  message: 'GET /user/login 404 5.345 ms - 10925',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:24'
+}
+{
+  message: 'GET /favicon-32x32.png 304 0.403 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:24'
+}
+{
+  message: 'GET /assets/log-in.svg 304 0.283 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:24'
+}
+{
+  message: 'GET /assets/list-bullet.svg 304 1.616 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:24'
+}
+{
+  message: 'GET /assets/plus.svg 304 1.376 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:24'
+}
+{
+  message: 'GET /assets/users.svg 304 1.306 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:24'
+}
+{
+  message: 'GET /assets/information-circle.svg 304 0.396 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:24'
+}
+{
+  message: 'GET /assets/home.svg 304 5.625 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:24'
+}
+{
+  message: 'GET /assets/briefcase.svg 304 0.258 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:24'
+}
+{
+  message: 'GET /assets/user-plus.svg 304 0.302 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:24'
+}
+{
+  message: 'GET /assets/log-out.svg 304 0.599 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:24'
+}
+{
+  message: 'GET /user/logout 404 4.146 ms - 10925',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:28'
+}
+{
+  message: 'GET /favicon-32x32.png 304 0.684 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:28'
+}
+{
+  message: 'GET /assets/log-out.svg 304 0.572 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:28'
+}
+{
+  message: 'GET /assets/user-plus.svg 304 1.901 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:28'
+}
+{
+  message: 'GET /assets/home.svg 304 3.476 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:28'
+}
+{
+  message: 'GET /assets/log-in.svg 304 0.194 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:28'
+}
+{
+  message: 'GET /assets/list-bullet.svg 304 0.236 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:28'
+}
+{
+  message: 'GET /assets/briefcase.svg 304 0.266 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:28'
+}
+{
+  message: 'GET /assets/plus.svg 304 0.146 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:28'
+}
+{
+  message: 'GET /assets/users.svg 304 0.160 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:28'
+}
+{
+  message: 'GET /assets/information-circle.svg 304 0.204 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:54:28'
+}
+{
+  message: 'GET / 304 16.064 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:56:28'
+}
+{
+  message: 'GET /favicon-32x32.png 304 7.511 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:56:28'
+}
+{
+  message: 'GET /assets/log-in.svg 304 2.315 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:56:28'
+}
+{
+  message: 'GET /assets/list-bullet.svg 304 5.385 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:56:28'
+}
+{
+  message: 'GET /assets/plus.svg 304 25.512 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:56:28'
+}
+{
+  message: 'GET /assets/users.svg 304 2.798 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:56:28'
+}
+{
+  message: 'GET /assets/information-circle.svg 304 2.854 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:56:28'
+}
+{
+  message: 'GET /assets/user-plus.svg 304 0.382 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:56:28'
+}
+{
+  message: 'GET /assets/home.svg 304 1.135 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:56:28'
+}
+{
+  message: 'GET /assets/briefcase.svg 304 1.430 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:56:28'
+}
+{
+  message: 'GET /assets/log-out.svg 304 0.724 ms - -',
+  level: 'info',
+  timestamp: '05-12-2026 22:56:28'
+}
+{
+  message: 'HEAD / 200 12.393 ms - 10178',
+  level: 'info',
+  timestamp: '05-12-2026 22:58:14'
+}
