@@ -1,0 +1,75 @@
+{"level":"info","message":"🔨 Creando backend","timestamp":"2026-12-05T15:44:05.806Z"}
+{"level":"info","message":"🔨 Creando servidor de Archivos Estáticos","timestamp":"2026-12-05T15:44:05.813Z"}
+{"level":"info","message":"🛣️ Registrando rutas","timestamp":"2026-12-05T15:44:05.814Z"}
+{"level":"info","message":"GET / 200 19.240 ms - 1251","timestamp":"2026-12-05T15:44:09.334Z"}
+{"level":"info","message":"GET /favicon-32x32.png 304 1.130 ms - -","timestamp":"2026-12-05T15:44:09.402Z"}
+{"level":"info","message":"GET /users 304 1.998 ms - -","timestamp":"2026-12-05T15:44:18.123Z"}
+{"level":"error","message":"Esto es un mensaje de ERROR - algo falló","timestamp":"2026-12-05T15:44:23.195Z"}
+{"level":"warn","message":"Esto es un mensaje de WARN - algo podría estar mal","timestamp":"2026-12-05T15:44:23.196Z"}
+{"level":"info","message":"Esto es un mensaje de INFO - operación exitosa","timestamp":"2026-12-05T15:44:23.197Z"}
+{"level":"info","message":"GET /test-logs 304 4.754 ms - -","timestamp":"2026-12-05T15:44:23.200Z"}
+{"level":"info","message":"GET / 304 4.367 ms - -","timestamp":"2026-12-05T15:44:28.880Z"}
+{"level":"info","message":"GET /favicon-32x32.png 304 0.398 ms - -","timestamp":"2026-12-05T15:44:28.954Z"}
+{"level":"info","message":"GET /favicon.ico 304 0.408 ms - -","timestamp":"2026-12-05T15:44:29.062Z"}
+{"level":"info","message":"GET / 304 3.167 ms - -","timestamp":"2026-12-05T15:44:29.999Z"}
+{"level":"info","message":"GET /favicon-32x32.png 304 0.673 ms - -","timestamp":"2026-12-05T15:44:30.068Z"}
+{"level":"info","message":"GET /favicon.ico 304 0.337 ms - -","timestamp":"2026-12-05T15:44:30.133Z"}
+{"level":"info","message":"GET / 304 2.439 ms - -","timestamp":"2026-12-05T15:44:30.632Z"}
+{"level":"info","message":"GET /favicon-32x32.png 304 0.334 ms - -","timestamp":"2026-12-05T15:44:30.738Z"}
+{"level":"info","message":"GET /favicon.ico 304 0.313 ms - -","timestamp":"2026-12-05T15:44:30.803Z"}
+{"level":"info","message":"GET / 304 3.610 ms - -","timestamp":"2026-12-05T15:44:31.212Z"}
+{"level":"info","message":"GET /favicon-32x32.png 304 0.221 ms - -","timestamp":"2026-12-05T15:44:31.282Z"}
+{"level":"info","message":"GET /favicon.ico 304 0.264 ms - -","timestamp":"2026-12-05T15:44:31.345Z"}
+{"level":"info","message":"GET / 304 2.282 ms - -","timestamp":"2026-12-05T15:44:32.765Z"}
+{"level":"info","message":"GET /favicon-32x32.png 304 0.890 ms - -","timestamp":"2026-12-05T15:44:32.837Z"}
+{"level":"info","message":"GET /favicon.ico 304 0.865 ms - -","timestamp":"2026-12-05T15:44:32.915Z"}
+{"level":"info","message":"GET / 304 2.918 ms - -","timestamp":"2026-12-05T15:44:32.961Z"}
+{"level":"info","message":"GET /favicon-32x32.png 304 1.303 ms - -","timestamp":"2026-12-05T15:44:33.068Z"}
+{"level":"info","message":"GET / 304 2.849 ms - -","timestamp":"2026-12-05T15:44:33.358Z"}
+{"level":"info","message":"GET /favicon-32x32.png 304 0.271 ms - -","timestamp":"2026-12-05T15:44:33.427Z"}
+{"level":"info","message":"GET /favicon.ico 304 0.259 ms - -","timestamp":"2026-12-05T15:44:33.531Z"}
+{"level":"info","message":"🔨 Creando backend","timestamp":"2026-12-05T15:48:44.947Z"}
+{"level":"info","message":"🔨 Creando backend","timestamp":"2026-12-05T15:48:45.993Z"}
+{"level":"info","message":"🔨 Creando backend","timestamp":"2026-12-05T15:48:55.150Z"}
+{"level":"info","message":"🔨 Creando servidor de Archivos Estáticos","timestamp":"2026-12-05T15:48:55.154Z"}
+{"level":"info","message":"🛣️ Registrando rutas","timestamp":"2026-12-05T15:48:55.155Z"}
+{"level":"info","message":"GET / 500 24.910 ms - 1603","timestamp":"2026-12-05T15:48:59.644Z"}
+{"level":"info","message":"GET / 500 15.029 ms - 1603","timestamp":"2026-12-05T15:49:04.749Z"}
+{"level":"info","message":"GET /favicon.ico 304 1.600 ms - -","timestamp":"2026-12-05T15:49:04.842Z"}
+{"level":"info","message":"🔨 Creando backend","timestamp":"2026-12-05T15:49:16.688Z"}
+{"level":"info","message":"🔨 Creando servidor de Archivos Estáticos","timestamp":"2026-12-05T15:49:16.694Z"}
+{"level":"info","message":"🛣️ Registrando rutas","timestamp":"2026-12-05T15:49:16.695Z"}
+{"level":"info","message":"GET / 500 25.318 ms - 1603","timestamp":"2026-12-05T15:49:19.250Z"}
+{"level":"info","message":"GET / 500 9.467 ms - 1603","timestamp":"2026-12-05T15:49:27.674Z"}
+{"level":"info","message":"GET /favicon.ico 200 5.280 ms - 15406","timestamp":"2026-12-05T15:49:27.807Z"}
+{"level":"info","message":"GET / 500 13.313 ms - 1603","timestamp":"2026-12-05T15:49:39.695Z"}
+{"level":"info","message":"GET /favicon.ico 200 1.109 ms - 15406","timestamp":"2026-12-05T15:49:39.780Z"}
+{"level":"info","message":"GET / 500 6.072 ms - 1603","timestamp":"2026-12-05T15:49:40.731Z"}
+{"level":"info","message":"GET /favicon.ico 200 2.276 ms - 15406","timestamp":"2026-12-05T15:49:40.815Z"}
+{"level":"info","message":"GET / 500 7.151 ms - 1603","timestamp":"2026-12-05T15:49:41.201Z"}
+{"level":"info","message":"GET /favicon.ico 200 0.817 ms - 15406","timestamp":"2026-12-05T15:49:41.327Z"}
+{"level":"info","message":"GET / 500 4.900 ms - 1603","timestamp":"2026-12-05T15:49:41.477Z"}
+{"level":"info","message":"GET /favicon.ico 200 0.599 ms - 15406","timestamp":"2026-12-05T15:49:41.564Z"}
+{"level":"info","message":"GET / 500 11.124 ms - 1603","timestamp":"2026-12-05T15:49:41.771Z"}
+{"level":"info","message":"GET /favicon.ico 200 0.510 ms - 15406","timestamp":"2026-12-05T15:49:41.856Z"}
+{"level":"info","message":"GET / 500 6.113 ms - 1603","timestamp":"2026-12-05T15:49:42.009Z"}
+{"level":"info","message":"GET /favicon.ico 200 0.612 ms - 15406","timestamp":"2026-12-05T15:49:42.096Z"}
+{"level":"info","message":"🔨 Creando backend","timestamp":"2026-12-05T15:50:10.882Z"}
+{"level":"info","message":"🔨 Creando servidor de Archivos Estáticos","timestamp":"2026-12-05T15:50:10.889Z"}
+{"level":"info","message":"🛣️ Registrando rutas","timestamp":"2026-12-05T15:50:10.890Z"}
+{"level":"info","message":"🔨 Creando backend","timestamp":"2026-12-05T15:50:25.819Z"}
+{"level":"info","message":"🔨 Creando backend","timestamp":"2026-12-05T15:50:44.264Z"}
+{"level":"info","message":"🔨 Creando backend","timestamp":"2026-12-05T15:51:28.501Z"}
+{"level":"info","message":"🔨 Creando servidor de Archivos Estáticos","timestamp":"2026-12-05T15:51:28.506Z"}
+{"level":"info","message":"🛣️ Registrando rutas","timestamp":"2026-12-05T15:51:28.509Z"}
+{"level":"info","message":"GET / 200 18.331 ms - 1417","timestamp":"2026-12-05T15:51:32.106Z"}
+{"level":"info","message":"GET /favicon-32x32.png 304 4.912 ms - -","timestamp":"2026-12-05T15:51:32.187Z"}
+{"level":"info","message":"GET /favicon.ico 304 0.538 ms - -","timestamp":"2026-12-05T15:51:32.816Z"}
+{"level":"info","message":"GET / 200 9.878 ms - 1417","timestamp":"2026-12-05T15:51:41.358Z"}
+{"level":"info","message":"GET /favicon-32x32.png 200 26.171 ms - 1190","timestamp":"2026-12-05T15:51:41.459Z"}
+{"level":"info","message":"GET /favicon.ico 200 3.331 ms - 15406","timestamp":"2026-12-05T15:51:41.912Z"}
+{"level":"info","message":"GET / 304 3.553 ms - -","timestamp":"2026-12-05T15:51:44.844Z"}
+{"level":"info","message":"GET /favicon-32x32.png 304 5.801 ms - -","timestamp":"2026-12-05T15:51:44.933Z"}
+{"level":"info","message":"GET / 304 2.565 ms - -","timestamp":"2026-12-05T15:51:46.603Z"}
+{"level":"info","message":"GET /favicon-32x32.png 304 0.429 ms - -","timestamp":"2026-12-05T15:51:46.682Z"}
+{"level":"info","message":"GET /users 304 0.718 ms - -","timestamp":"2026-12-05T15:51:47.680Z"}

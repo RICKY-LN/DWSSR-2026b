@@ -1,16 +1,47 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>{{title}}</title>
-    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
-    <link rel="shortcut icon" href="/favicon-32x32.png" type="image/png">
+<html data-theme="light">
 
-    <!-- Carga de script y estilos -->
-    {{!-- Cargando los scripts con el Helper  --}}
-    {{{ viteAssets }}}
-    
-  </head>
-  <body>
+<head>
+  <title>{{title}}</title>
+
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+
+  {{!-- Carga de estilos y scripts de Vite --}}
+  {{{viteAssets}}}
+</head>
+
+<body>
+
+  <!-- Barra de navegación -->
+  <nav class="navbar bg-primary text-primary-content shadow-md">
+
+    <!-- Sección izquierda: logo y nombre -->
+    <div class="navbar-start">
+      <a href="/" class="btn btn-ghost gap-2">
+        <img src="/favicon-32x32.png" alt="Logo" class="h-8 w-8" />
+
+        <span class="text-xl font-bold tracking-wide">
+          DWSSR
+        </span>
+      </a>
+    </div>
+
+    <!-- Sección derecha: menú -->
+    <div class="navbar-end">
+      <ul class="menu menu-horizontal px-1 gap-1">
+        <li><a href="/" class="hover:text-accent font-medium">Inicio</a></li>
+        <li><a href="/users" class="hover:text-accent font-medium">Usuarios</a></li>
+        <li><a href="/test-logs" class="hover:text-accent font-medium">Diagnósticos</a></li>
+      </ul>
+    </div>
+
+  </nav>
+
+  <!-- Contenido principal -->
+  <main class="p-8">
     {{{body}}}
-    </body>
+  </main>
+
+</body>
+
 </html>

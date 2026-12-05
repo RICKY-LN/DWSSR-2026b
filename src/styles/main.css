@@ -1,24 +1,9 @@
-@import 'tailwindcss';
+@import "tailwindcss";
 
-/*
-  Indica a Tailwind CSS dónde buscar
-  las clases utilizadas en las vistas de Handlebars.
-*/
+/* Buscar las clases utilizadas en las vistas Handlebars */
 @source "../../server/views/**/*.hbs";
 
-/* Estilos para los párrafos */
-p {
-  margin-top: 20px;
-}
-
-/* Estilos generales de la página */
-body {
-  padding: 50px;
-  font-family: 'Lucida Grande', Helvetica, Arial, sans-serif;
-  font-size: 14px;
-}
-
-/* Estilos para los encabezados principales */
-h1 {
-  color: #00b7ff;
+/* Importar DaisyUI y configurar los temas */
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark, cupcake;
 }
